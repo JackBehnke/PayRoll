@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jackb\\source\\repos\\JDB.PayReport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C9AF9F-3FE2-4B6D-A301-E20AFCBADCE5}|JDB.PayReport.UI\\JDB.PayReport.UI.vcxproj|C:\\Users\\Jackb\\source\\repos\\JDB.PayReport\\JDB.PayReport.UI\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4C9AF9F-3FE2-4B6D-A301-E20AFCBADCE5}|JDB.PayReport.UI\\JDB.PayReport.UI.vcxproj|solutionrelative:JDB.PayReport.UI\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\Jackb\\source\\repos\\JDB.PayReport\\JDB.PayReport.UI\\Main.cpp",
+              "RelativeDocumentMoniker": "JDB.PayReport.UI\\Main.cpp",
+              "ToolTip": "C:\\Users\\Jackb\\source\\repos\\JDB.PayReport\\JDB.PayReport.UI\\Main.cpp",
+              "RelativeToolTip": "JDB.PayReport.UI\\Main.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAWwCgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-13T00:03:12.782Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

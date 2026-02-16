@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JDB.PayReport.UI/JDB.PayReport.UI.vcxproj" Id="d4c9af9f-3fe2-4b6d-a301-e20afcbadce5" />
+</Solution>
